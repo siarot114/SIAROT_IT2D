@@ -2,23 +2,28 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
-        Scanner input = new Scanner(System.in);
+        System.out.println("----------------------------------------");
+        System.out.println("-----PORTFOLIO OF ACTIVITY-----");
+        System.out.println("NAME: MIKE GWAPO");
+        System.out.println("SECTION AND YEAR: IT2G");
+        System.out.println("----------------CONTENTS----------------");
+        System.out.println("1. Activity 1");
+        System.out.println("----------------------------------------");
+        System.out.print("Enter Selection: ");
 
-        System.out.print("Enter Name: ");
-        String name = input.nextLine();
+        int selection = scanner.nextInt();
+        scanner.nextLine(); // Clear buffer
 
-        System.out.print("Enter Birth Year: ");
-        int birthYear = input.nextInt();
-        input.nextLine();
+        System.out.println("----------------------------------------");
 
-        System.out.print("Enter Gender: ");
-        String gender = input.nextLine();
+        if (selection == 1) {
+            Activity1.execute(scanner);
+        } else {
+            System.out.println("Invalid selection.");
+        }
 
-        System.out.println();
-        System.out.println("Hello, " + name + "! Welcome to Java Programming!");
-        System.out.println("You were born in " + birthYear + " and your gender is " + gender + ".");
-
-        input.close();
+        scanner.close();
     }
 }
